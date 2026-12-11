@@ -1,0 +1,4 @@
+drive force weight (largest acceptable deviation),slowest pole 1/s,peak sigma(S) with observer,peak sigma(T) with observer,angle step settling s,angle step IAE beta deg s,angle step peak FxR N,time at drive limit %,side force peak beta error deg,friction -20% final beta error deg
+1000 N,-0.89,3.28,3.32,2.04,0.97,4923,0.1,0.95,1.00
+500 N (main),-0.81,2.13,2.25,2.98,1.53,3807,0.0,1.13,1.00
+300 N,-0.73,1.71,1.96,3.65,1.95,3353,0.0,1.25,1.00

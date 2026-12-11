@@ -1,0 +1,49 @@
+== LQI, full state ==
+closed-loop eig: [-31.285+0.j    -4.489+0.j    -1.042-0.93j  -1.042+0.93j  -0.813+0.j  ]
+stable: True  slowest pole -0.813  peak sigma(S) 1.012 at 37.07 rad/s  peak sigma(T) 1.380
+guaranteed simultaneous margins at the plant input: gain x0.50 to x84.47, phase +-59.2 deg
+  delta loop: gain margin up xinf, down x0.10; phase margin 93.8 deg at 26.04 rad/s
+  FxR   loop: gain margin up xinf, down x0.00; phase margin 73.5 deg at 2.68 rad/s
+== LQI ==
+closed-loop eig: [-31.285+0.j   -21.   +0.j   -18.   +0.j   -15.   +0.j   -10.   +0.j    -4.489+0.j    -1.042-0.93j  -1.042+0.93j  -0.813+0.j  ]
+stable: True  slowest pole -0.813  peak sigma(S) 2.132 at 8.04 rad/s  peak sigma(T) 2.249
+guaranteed simultaneous margins at the plant input: gain x0.68 to x1.88, phase +-27.1 deg
+  delta loop: gain margin up xinf, down x0.33; phase margin 68.9 deg at 64.45 rad/s
+  FxR   loop: gain margin up x5.31, down x0.00; phase margin 71.9 deg at 3.88 rad/s
+== Stanford ==
+closed-loop eig: [-21.   +0.j -18.   +0.j -15.   +0.j -10.   +0.j  -4.   +0.j  -2.447+0.j  -0.566+0.j]
+stable: True  slowest pole -0.566  peak sigma(S) 1.666 at 1.18 rad/s  peak sigma(T) 2.003
+guaranteed simultaneous margins at the plant input: gain x0.62 to x2.50, phase +-34.9 deg
+  delta loop: gain margin up xinf, down x0.43; phase margin 70.5 deg at 18.43 rad/s
+  FxR   loop: gain margin up xinf, down x0.00; phase margin 97.3 deg at 0.39 rad/s
+== PID ==
+closed-loop eig: [-82.622 +0.j    -51.508 +0.j    -21.    +0.j    -18.    +0.j    -15.    +0.j    -13.75 -24.524j -13.75 +24.524j -10.    +0.j     -1.409 -1.919j
+  -1.409 +1.919j  -0.366 +0.j   ]
+stable: True  slowest pole -0.366  peak sigma(S) 3.395 at 4.42 rad/s  peak sigma(T) 3.498
+guaranteed simultaneous margins at the plant input: gain x0.77 to x1.42, phase +-16.9 deg
+  delta loop: gain margin up xinf, down x0.00; phase margin 98.4 deg at 42.90 rad/s
+  FxR   loop: gain margin up x3.31, down x0.09; phase margin 52.9 deg at 6.10 rad/s
+== LQI drive 1000 N ==
+closed-loop eig: [-31.548+0.j   -21.   +0.j   -18.   +0.j   -15.   +0.j   -10.   +0.j    -4.74 +0.j    -1.611-0.86j  -1.611+0.86j  -0.893+0.j  ]
+stable: True  slowest pole -0.893  peak sigma(S) 3.282 at 8.88 rad/s  peak sigma(T) 3.316
+guaranteed simultaneous margins at the plant input: gain x0.77 to x1.44, phase +-17.5 deg
+  delta loop: gain margin up xinf, down x0.15; phase margin 79.5 deg at 4.99 rad/s
+  FxR   loop: gain margin up x3.42, down x0.00; phase margin 52.5 deg at 6.90 rad/s
+== LQI drive 300 N ==
+closed-loop eig: [-31.229+0.j    -21.   +0.j    -18.   +0.j    -15.   +0.j    -10.   +0.j     -4.443+0.j     -0.772-0.852j  -0.772+0.852j  -0.729+0.j   ]
+stable: True  slowest pole -0.729  peak sigma(S) 1.708 at 8.95 rad/s  peak sigma(T) 1.960
+guaranteed simultaneous margins at the plant input: gain x0.63 to x2.41, phase +-34.0 deg
+  delta loop: gain margin up xinf, down x0.39; phase margin 65.0 deg at 67.49 rad/s
+  FxR   loop: gain margin up x7.64, down x0.00; phase margin 74.4 deg at 2.33 rad/s
+== LQI drive 1000 N, full state ==
+closed-loop eig: [-31.548+0.j    -4.74 +0.j    -1.611-0.86j  -1.611+0.86j  -0.893+0.j  ]
+stable: True  slowest pole -0.893  peak sigma(S) 1.000 at 1000.00 rad/s  peak sigma(T) 1.287
+guaranteed simultaneous margins at the plant input: gain x0.50 to xinf, phase +-60.0 deg
+  delta loop: gain margin up xinf, down x0.03; phase margin 96.3 deg at 25.45 rad/s
+  FxR   loop: gain margin up xinf, down x0.00; phase margin 78.3 deg at 4.49 rad/s
+== LQI drive 300 N, full state ==
+closed-loop eig: [-31.229+0.j     -4.443+0.j     -0.772-0.852j  -0.772+0.852j  -0.729+0.j   ]
+stable: True  slowest pole -0.729  peak sigma(S) 1.031 at 4.42 rad/s  peak sigma(T) 1.502
+guaranteed simultaneous margins at the plant input: gain x0.51 to x32.93, phase +-58.0 deg
+  delta loop: gain margin up xinf, down x0.13; phase margin 93.1 deg at 26.24 rad/s
+  FxR   loop: gain margin up xinf, down x0.00; phase margin 71.4 deg at 1.94 rad/s

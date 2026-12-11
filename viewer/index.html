@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skid-pad drift controller: live simulation</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <div id="view">
+    <canvas id="gl"></canvas>
+    <div id="hud"></div>
+    <div id="banner" hidden><span id="bannerText"></span> <button id="bannerReset">Reset</button></div>
+    <div id="note" hidden></div>
+    <div id="pausedTag" hidden>PAUSED</div>
+    <div id="legend"><span class="sw main"></span><span id="legMain">LQI</span><span id="legGhostWrap" hidden><span class="sw ghost"></span><span id="legGhost"></span></span></div>
+  </div>
+  <aside id="panel">
+    <h1>Skid-pad drift controller</h1>
+    <div class="row" id="presets"></div>
+    <section id="staged">
+      <h2>Staged changes <span class="hint">take effect on Apply</span></h2>
+      <label>Drift angle <output id="oAngle"></output><input type="range" id="angle" min="16" max="30" step="0.5"></label>
+      <label>Radius <output id="oR"></output><input type="range" id="R" min="8" max="20" step="0.5"></label>
+      <label>Disturbance
+        <select id="windMode"><option value="off">Off</option><option value="side">Constant side force (car frame)</option><option value="world">Wind (fixed direction on the ground)</option></select></label>
+      <label>Strength <output id="oStrength"></output><input type="range" id="strength" min="0" max="1500" step="50"></label>
+      <label id="dirRow">Wind blows toward <output id="oDir"></output><input type="range" id="windDir" min="0" max="345" step="15"></label>
+      <div id="dirHint" class="hint2">0 deg = toward +X (right in the top-down view), 90 deg = toward the top.</div>
+      <label>Road friction <output id="oMu"></output><input type="range" id="mu" min="55" max="150" step="5"></label>
+      <div class="row two">
+        <span>Controller <select id="ctrl"><option>LQI</option><option>Stanford</option><option>PID</option></select></span>
+        <span>Second car <select id="ghost"><option value="none">None</option><option value="LQI">LQI</option><option value="LQI no integral">LQI, integral off</option><option value="Stanford">Stanford</option><option value="PID">PID</option></select></span>
+      </div>
+      <div class="row checks">
+        <label><input type="checkbox" id="integral"> Integral</label>
+        <label><input type="checkbox" id="useEstimate"> Observer feedback</label>
+        <label><input type="checkbox" id="noise"> Sensor noise</label>
+      </div>
+      <div class="row">
+        <button id="apply" class="primary">Apply</button>
+        <button id="revert">Revert</button>
+        <button id="reset">Reset</button>
+        <span id="applyMsg"></span>
+      </div>
+    </section>
+    <section id="viewctl">
+      <div class="row"><button id="pause">Pause</button><span class="seg" id="speed"></span><span class="seg" id="camera" title="Chase, top-down, or orbit (drag to rotate, scroll to zoom)"></span></div>
+      <div class="row checks" id="graphToggles"></div>
+    </section>
+    <section id="graphs"></section>
+    <footer id="footer"></footer>
+  </aside>
+</div>
+<script src="three.min.js"></script>
+<script src="data.js"></script>
+<script src="sim.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

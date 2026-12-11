@@ -1,0 +1,35 @@
+metric,LQI,Stanford,PID
+"Slowest closed-loop pole (1/s)",-0.81,-0.57,-0.37
+"Angle step: 5% settling time (s)",2.98,1.63,2.73
+"Angle step: overshoot (%)",12.8,0.0,12.6
+"Angle step: IAE beta (deg s)",1.53,2.15,1.21
+"Angle step: peak R error (m)",1.19,1.11,0.29
+"Radius step: 5% settling time (s)",0.28,4.67,0.14
+"Radius step: overshoot (%)",20.7,0.0,16.1
+"Radius step: IAE R (m s)",0.16,2.21,0.07
+"Radius step: path-radius settling time (s)",0.71,4.57,1.94
+"Angle step: peak |tildedelta| (deg)",4.87,3.30,3.42
+"Angle step: RMS tildedelta (deg)",3.18,2.95,3.06
+"Angle step: peak |tilde F_{xR}| (N)",1280,216,2229
+"Radius step: peak |tildedelta| (deg)",7.40,1.21,5.50
+"Radius step: RMS tildedelta (deg)",0.93,0.82,0.93
+"Radius step: peak |tilde F_{xR}| (N)",733,394,632
+"Radius step: RMS tilde F_{xR} (N)",152,102,163
+"Side force: peak |tildedelta| (deg)",1.30,3.44,0.66
+"Side force: RMS tilde F_{xR} (N)",248,68,261
+"Angle step: RMS tilde F_{xR} (N)",245,195,292
+"Angle step: peak F_{xR} (N)",3807,2744,4757
+"Side force 800 N: final beta error (deg)",0.00,2.51,0.00
+"Side force 800 N: final R error (m)",0.00,-1.50,-0.00
+"Wind 800 N: peak beta error (deg)",1.63,3.07,1.40
+"mu -20%: final beta error (deg)",1.00,-20.66,1.00
+"mu +20%: final beta error (deg)",-0.97,6.09,-0.97
+"Mass +10%: final beta error (deg)",-0.44,0.88,-0.44
+"Mass +10%: final R error (m)",0.03,-1.18,0.03
+"Exact kinematics: final beta error (deg)",-0.20,-0.19,-0.20
+"Sensor noise: RMS beta - betahat (deg)",0.027,0.027,0.027
+"Friction range held within 3 deg and 1 m (% of design)",55-150,100-100,55-150
+"Peak barsigma(S)",2.13,1.67,3.40
+"Peak barsigma(T)",2.25,2.00,3.50
+"Phase margin, delta loop (deg)",68.9,70.5,98.4
+"Phase margin, F_{xR} loop (deg)",71.9,97.3,52.9

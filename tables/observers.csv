@@ -1,0 +1,10 @@
+observer (LQI in the loop),RMS beta - betahat deg,final beta - betahat deg,IAE beta deg s,RMS steer deg
+main fast + disturbance state / noise,0.159,0.001,1.64,0.237
+main slow + disturbance state / noise,0.138,0.002,1.76,0.262
+main fast / noise,0.095,-0.001,1.34,0.194
+main slow / noise,0.193,-0.000,1.92,0.295
+GPS fast / noise,0.178,-0.009,2.42,0.498
+GPS slow / noise,0.187,-0.006,2.97,0.437
+main fast + disturbance state / linear observer / angle step,0.487,-0.054,1.35,3.346
+main fast / linear observer / angle step,1.573,-0.079,5.24,4.242
+main fast + disturbance state / nonlinear copy / angle step,0.001,0.000,1.53,3.175

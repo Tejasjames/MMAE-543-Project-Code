@@ -1,0 +1,129 @@
+== LQI, identity weights ==
+Q_I diag [1. 1.]  Q_x diag [1. 1. 1.]  Q_u diag [1. 1.]
+L_I =
+ [[-0.0067  1.    ]
+ [ 1.      0.0067]] 
+L =
+ [[-0.3249 -1.2816  0.5332]
+ [ 1.0793 -0.0591 -0.3536]]
+eig(A_a + B_a [L_I L]) = [-24.9015-2.8257j -24.9015+2.8257j  -0.1777-0.6837j  -0.1777+0.6837j  -0.0003+0.j    ]
+P positive definite: True  slowest pole -0.00028508368586408785 
+
+== LQI, drive 1000 N weights ==
+Q_I diag [816.3265   4.    ]  Q_x diag [816.3265 100.       4.    ]  Q_u diag [131.3123   0.    ]
+L_I =
+ [[    0.6194     0.1691]
+ [27675.6434  -496.8782]] 
+L =
+ [[    1.3933    -0.9326     0.1014]
+ [39106.8705 -4880.911  -1419.232 ]]
+eig(A_a + B_a [L_I L]) = [-31.5484+0.j      -4.74  +0.j      -1.6113-0.8605j  -1.6113+0.8605j  -0.8928+0.j    ]
+P positive definite: True  slowest pole -0.8928421477372904 
+
+== LQI, drive 500 N weights ==
+Q_I diag [816.3265   4.    ]  Q_x diag [816.3265 100.       4.    ]  Q_u diag [131.3123   0.    ]
+L_I =
+ [[    1.0988     0.1567]
+ [12823.5338  -440.7144]] 
+L =
+ [[    2.0268    -1.0003     0.0948]
+ [20775.417  -2074.9787 -1338.7069]]
+eig(A_a + B_a [L_I L]) = [-31.285 +0.j      -4.4892+0.j      -1.0421-0.9295j  -1.0421+0.9295j  -0.8134+0.j    ]
+P positive definite: True  slowest pole -0.8133720395813517 
+
+== LQI, drive 300 N weights ==
+Q_I diag [816.3265   4.    ]  Q_x diag [816.3265 100.       4.    ]  Q_u diag [131.3123   0.    ]
+L_I =
+ [[   1.3201    0.1481]
+ [7271.4872 -317.6709]] 
+L =
+ [[    2.3354    -1.0306     0.0945]
+ [13086.3213 -1145.0287 -1179.5523]]
+eig(A_a + B_a [L_I L]) = [-31.229 +0.j      -4.4431+0.j      -0.7723-0.8517j  -0.7723+0.8517j  -0.7287+0.j    ]
+P positive definite: True  slowest pole -0.7287022388725232 
+
+== Observer, main set, slow poles [-5.0, -6.0, -7.0] ==
+K =
+ [[ 1.9405  0.0054  0.1566]
+ [-6.     -0.     -1.7903]
+ [ 3.9234 -6.8036  0.0367]]
+eig(A + K C) = [-7. -6. -5.]  noise-driven std of beta^ error: 0.0089 deg, r^: 0.00166 rad/s, Ux^: 0.0029 m/s
+output-feedback closed loop (8 states) eig = [-31.285 +0.j      -7.    +0.j      -6.    +0.j      -5.    +0.j      -4.4892+0.j      -1.0421-0.9295j  -1.0421+0.9295j  -0.8134+0.j    ] 
+
+== Observer, main set, fast poles [-15.0, -18.0, -21.0] ==
+K =
+ [[  3.8216  -0.1649   0.7484]
+ [-18.      -0.      -1.7903]
+ [  3.9234 -20.8036   0.0367]]
+eig(A + K C) = [-21. -18. -15.]  noise-driven std of beta^ error: 0.0218 deg, r^: 0.00106 rad/s, Ux^: 0.0051 m/s
+output-feedback closed loop (8 states) eig = [-31.285 +0.j     -21.    +0.j     -18.    +0.j     -15.    +0.j      -4.4892+0.j      -1.0421-0.9295j  -1.0421+0.9295j  -0.8134+0.j    ] 
+
+== Observer, gps set, slow poles [-5.0, -6.0, -7.0] ==
+K =
+ [[  1.4429  -0.9745   0.9434]
+ [ -0.3094  11.2047 -10.7882]
+ [  3.8068  -7.0333   0.2211]]
+eig(A + K C) = [-7. -6. -5.]  noise-driven std of beta^ error: 0.0470 deg, r^: 0.01010 rad/s, Ux^: 0.0030 m/s
+output-feedback closed loop (8 states) eig = [-31.285 +0.j      -7.    +0.j      -6.    +0.j      -5.    +0.j      -4.4892+0.j      -1.0421-0.9295j  -1.0421+0.9295j  -0.8134+0.j    ] 
+
+== Observer, gps set, fast poles [-15.0, -18.0, -21.0] ==
+K =
+ [[  1.4429  -4.8486   4.5096]
+ [-12.3094  11.2047 -10.7882]
+ [  3.8068 -21.0333   0.2211]]
+eig(A + K C) = [-21. -18. -15.]  noise-driven std of beta^ error: 0.1308 deg, r^: 0.00584 rad/s, Ux^: 0.0051 m/s
+output-feedback closed loop (8 states) eig = [-31.285 +0.j     -21.    +0.j     -18.    +0.j     -15.    +0.j      -4.4892+0.j      -1.0421-0.9295j  -1.0421+0.9295j  -0.8134+0.j    ] 
+
+== Disturbance-augmented observer, main set ==
+rank N_e = 4 of 4
+slow poles [-5.0, -6.0, -7.0, -4.0] 
+K_e =
+ [[  2.9127   0.3961   0.1687]
+ [-10.9785   0.1247  -1.7844]
+ [  3.9535  -5.5752   0.0119]
+ [ 15.5722  -0.3895  -0.0187]] 
+eig(A_e + K_e C_e) = [-7. -6. -5. -4.]
+fast poles [-15.0, -18.0, -21.0, -10.0] 
+K_e =
+ [[ 11.0478  -1.8326   0.8464]
+ [-30.9743   0.3346  -1.7845]
+ [  4.5095 -16.1352   0.1244]
+ [117.1053  -2.5304  -0.044 ]] 
+eig(A_e + K_e C_e) = [-21. -18. -15. -10.]
+
+== Reference feedforward of the linear model ==
+N_x =
+ [[ 1.      0.    ]
+ [ 0.036  -0.026 ]
+ [ 2.979   0.3106]] 
+N_u =
+ [[    0.9307    -0.009 ]
+ [-3507.6576   -24.0172]]
+
+== Plain LQR (same Q_x, Q_u, no integral state) ==
+L =
+ [[    2.6955    -0.9808     0.0467]
+ [10776.4892 -1382.4199  -819.1795]] 
+eig(A + B L) = [-31.4771+0.j  -2.8895+0.j  -0.9245+0.j]
+
+== Pole placement on (A_a, B_a), poles [-1.5, (-2+2j), (-2-2j), -5.0, -30.0] ==
+L_I =
+ [[    1.9458     0.3524]
+ [14511.5019 -7725.8886]] 
+L =
+ [[    0.0154    -1.0567     0.1351]
+ [54914.9711 13061.2558 -3203.2504]] 
+eig = [-30. +0.j  -5. +0.j  -2. -2.j  -2. +2.j  -1.5+0.j]
+
+== Observability of the augmented system [x~, d] with (r, Ux, ay) ==
+rank N_e = 4 of 4, singular values [17666.2592    32.4535     1.2308     0.9995]
+  eigenvalue -10.7642: rank [A_e - sI; C_e] = 4, sigma_min = 4.9741
+  eigenvalue   2.3197: rank [A_e - sI; C_e] = 4, sigma_min = 1.1293
+  eigenvalue   0.1924: rank [A_e - sI; C_e] = 4, sigma_min = 0.8996
+  eigenvalue   0.0000: rank [A_e - sI; C_e] = 4, sigma_min = 0.8787
+  sensors r only  : rank 4, sigma_min 0.0145
+  sensors Ux only : rank 4, sigma_min 0.5757
+  sensors ay only : rank 4, sigma_min 0.0017
+  sensors r, Ux   : rank 4, sigma_min 0.6480
+  sensors r, ay   : rank 4, sigma_min 0.0968
+  sensors Ux, ay  : rank 4, sigma_min 0.9981

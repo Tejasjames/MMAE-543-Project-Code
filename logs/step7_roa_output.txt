@@ -1,0 +1,5 @@
+Converged initial conditions on the 23 x 21 grid (drift angle 3-47 deg, yaw rate 0.15-1.15 rad/s, design point 23 deg, 0.650 rad/s):
+  LQI      : 483 of 483 (100%);  drift angle range at r_eq: 3 to 47 deg;  yaw rate range at 23 deg: 0.15 to 1.15 rad/s
+  Stanford : 284 of 483 (59%);  drift angle range at r_eq: 3 to 29 deg;  yaw rate range at 23 deg: 0.15 to 1.15 rad/s
+  PID      : 483 of 483 (100%);  drift angle range at r_eq: 3 to 47 deg;  yaw rate range at 23 deg: 0.15 to 1.15 rad/s
+Lyapunov level set V = x_a' P x_a < 0.0320 (z = 0, Ux = Ux_eq): drift angle 22.5 to 23.5 deg, yaw rate 0.565 to 0.740 rad/s

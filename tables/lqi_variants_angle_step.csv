@@ -1,0 +1,10 @@
+controller,settling s,overshoot %,IAE beta deg s,peak R error m,peak FxR N
+LQI with reference feedforward (main),2.98,12.8,1.53,1.19,3807
+LQI integral only,3.55,0.0,4.47,0.19,2743
+LQI table feedforward,2.96,12.5,1.52,1.21,3793
+Pole placement,1.26,11.1,0.62,0.21,4923
+Plain LQR,0.87,1.8,1.27,1.52,3274
+PID pairing A,7.33,0.0,11.74,0.36,3028
+PID pairing B (main PID),2.73,12.6,1.21,0.29,4757
+PID static decoupler,0.33,4.1,0.61,0.77,4923
+Stanford,1.63,0.0,2.15,1.11,2744

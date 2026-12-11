@@ -1,0 +1,7 @@
+numpy
+scipy
+matplotlib
+
+# Only for rebuilding the slides (slides/build_slides.py):
+# python-pptx
+# lxml

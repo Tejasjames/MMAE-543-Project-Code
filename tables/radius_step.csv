@@ -1,0 +1,5 @@
+controller,R = V/r settling s,path radius settling s,peak steer deviation deg,peak |steer| deg,peak FxR deviation N,saturated %
+LQI,0.28,0.71,7.40,21.24,733,0.0
+LQI integral only,1.61,2.85,0.88,14.72,354,0.0
+Stanford,4.67,4.57,1.21,15.05,394,0.0
+PID,0.14,1.94,5.50,19.35,632,0.0

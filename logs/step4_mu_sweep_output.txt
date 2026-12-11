@@ -1,0 +1,49 @@
+Equilibrium at (23 deg, 12 m) on the true plant:
+  mu x0.50 = 0.275: delta -15.30 deg, Ux  5.10 m/s, FxR   1229 N, front grip 87.2%
+  mu x0.55 = 0.303: delta -15.15 deg, Ux  5.34 m/s, FxR   1356 N, front grip 87.1%
+  mu x0.60 = 0.330: delta -15.00 deg, Ux  5.58 m/s, FxR   1484 N, front grip 87.0%
+  mu x0.65 = 0.358: delta -14.85 deg, Ux  5.80 m/s, FxR   1612 N, front grip 87.0%
+  mu x0.70 = 0.385: delta -14.71 deg, Ux  6.02 m/s, FxR   1741 N, front grip 86.9%
+  mu x0.75 = 0.413: delta -14.56 deg, Ux  6.23 m/s, FxR   1870 N, front grip 86.8%
+  mu x0.80 = 0.440: delta -14.42 deg, Ux  6.43 m/s, FxR   2000 N, front grip 86.7%
+  mu x0.85 = 0.468: delta -14.27 deg, Ux  6.63 m/s, FxR   2131 N, front grip 86.7%
+  mu x0.90 = 0.495: delta -14.13 deg, Ux  6.81 m/s, FxR   2263 N, front grip 86.6%
+  mu x0.95 = 0.522: delta -13.98 deg, Ux  7.00 m/s, FxR   2395 N, front grip 86.5%
+  mu x1.00 = 0.550: delta -13.84 deg, Ux  7.18 m/s, FxR   2527 N, front grip 86.4%
+  mu x1.05 = 0.578: delta -13.70 deg, Ux  7.35 m/s, FxR   2661 N, front grip 86.3%
+  mu x1.10 = 0.605: delta -13.56 deg, Ux  7.52 m/s, FxR   2795 N, front grip 86.3%
+  mu x1.15 = 0.632: delta -13.42 deg, Ux  7.69 m/s, FxR   2929 N, front grip 86.2%
+  mu x1.20 = 0.660: delta -13.28 deg, Ux  7.85 m/s, FxR   3065 N, front grip 86.1%
+  mu x1.25 = 0.688: delta -13.14 deg, Ux  8.01 m/s, FxR   3200 N, front grip 86.0%
+  mu x1.30 = 0.715: delta -13.00 deg, Ux  8.16 m/s, FxR   3337 N, front grip 86.0%
+  mu x1.35 = 0.743: delta -12.86 deg, Ux  8.31 m/s, FxR   3474 N, front grip 85.9%
+  mu x1.40 = 0.770: delta -12.72 deg, Ux  8.46 m/s, FxR   3611 N, front grip 85.8%
+  mu x1.45 = 0.797: delta -12.58 deg, Ux  8.61 m/s, FxR   3750 N, front grip 85.7%
+  mu x1.50 = 0.825: delta -12.45 deg, Ux  8.75 m/s, FxR   3888 N, front grip 85.7%
+
+mu factor                                  LQI                          Stanford                               PID
+               holds  ss_beta   ss_R   sat%      holds  ss_beta   ss_R   sat%      holds  ss_beta   ss_R   sat%   
+    0.50       False   -9.20   -3.17   99.6      False  -26.55   -9.18   99.3      False    4.01   -0.27    9.3   
+    0.55       True     2.37   -0.21    3.7      False  -25.09   -9.01   99.2      True     2.36   -0.21    8.6   
+    0.60       True     2.07   -0.19    1.4      False  -24.15   -8.88   99.1      True     2.07   -0.19    7.2   
+    0.65       True     1.79   -0.16    0.5      False  -23.23   -8.75   99.0      True     1.79   -0.16    5.7   
+    0.70       True     1.52   -0.14    0.0      False  -22.35   -8.61   98.8      True     1.52   -0.14    4.1   
+    0.75       True     1.26   -0.11    0.0      False  -21.49   -8.46   98.6      True     1.26   -0.11    2.4   
+    0.80       True     1.00   -0.09    0.0      False  -20.66   -8.30   97.6      True     1.00   -0.09    0.0   
+    0.85       True     0.75   -0.07    0.0      False   -3.72    4.20    0.0      True     0.75   -0.07    0.0   
+    0.90       True     0.49   -0.05    0.0      False   -2.58    2.58    0.0      True     0.49   -0.05    0.0   
+    0.95       True     0.25   -0.02    0.0      False   -1.33    1.19    0.0      True     0.25   -0.02    0.0   
+    1.00       True     0.00   -0.00    0.0      True     0.00    0.00    0.0      True     0.00    0.00    0.0   
+    1.05       True    -0.24    0.02    0.0      False    1.42   -1.02    0.0      True    -0.24    0.02    0.0   
+    1.10       True    -0.49    0.05    0.0      False    2.91   -1.90    0.0      True    -0.49    0.05    0.0   
+    1.15       True    -0.73    0.07    0.0      False    4.47   -2.66    0.0      True    -0.73    0.07    0.0   
+    1.20       True    -0.97    0.09    0.0      False    6.09   -3.31    0.0      True    -0.97    0.09    0.0   
+    1.25       True    -1.21    0.12    0.0      False    7.74   -3.87    0.0      True    -1.21    0.12    0.6   
+    1.30       True    -1.46    0.14    0.0      False    9.42   -4.35    0.0      True    -1.46    0.14    2.0   
+    1.35       True    -1.70    0.16    0.0      False   11.11   -4.76    0.0      True    -1.70    0.16    3.2   
+    1.40       True    -1.95    0.19    0.6      False   12.79   -5.11    0.0      True    -1.95    0.19    4.4   
+    1.45       True    -2.20    0.21    1.0      False   14.44   -5.40    0.0      True    -2.20    0.21    5.6   
+    1.50       True    -2.46    0.24    1.3      False   16.05   -5.65    0.0      True    -2.46    0.24    6.6   
+LQI: holds the drift for mu factor 0.55 to 1.50 (mu 0.303 to 0.825)
+Stanford: holds the drift for mu factor 1.00 to 1.00 (mu 0.550 to 0.550)
+PID: holds the drift for mu factor 0.55 to 1.50 (mu 0.303 to 0.825)

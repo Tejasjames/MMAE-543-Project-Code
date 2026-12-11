@@ -1,0 +1,5 @@
+10 80%lock/fu.90 (np.float64(17.5), np.float64(28.0)) lock/fu.95 (np.float64(10.0), np.float64(32.25)) 80%/fu.95 (np.float64(10.0), np.float64(28.0))
+12 80%lock/fu.90 (np.float64(18.5), np.float64(27.0)) lock/fu.95 (np.float64(10.0), np.float64(31.25)) 80%/fu.95 (np.float64(10.0), np.float64(27.0))
+14 80%lock/fu.90 (np.float64(19.0), np.float64(26.25)) lock/fu.95 (np.float64(10.75), np.float64(30.5)) 80%/fu.95 (np.float64(10.75), np.float64(26.25))
+16 80%lock/fu.90 (np.float64(19.5), np.float64(25.75)) lock/fu.95 (np.float64(11.25), np.float64(29.75)) 80%/fu.95 (np.float64(11.25), np.float64(25.75))
+20 80%lock/fu.90 (np.float64(20.25), np.float64(24.75)) lock/fu.95 (np.float64(12.0), np.float64(29.0)) 80%/fu.95 (np.float64(12.0), np.float64(24.75))

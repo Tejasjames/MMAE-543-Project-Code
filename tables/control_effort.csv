@@ -1,0 +1,37 @@
+scenario,controller,peak |delta| deg,peak delta deviation deg,RMS delta deviation deg,peak FxR N,peak FxR deviation N,RMS FxR deviation N,time saturated %
+Hold from offset,LQI,14.17,1.88,0.30,3681,1153,235,0.0
+Hold from offset,Stanford,13.84,4.52,1.19,2816,289,94,0.0
+Hold from offset,PID,14.15,1.79,0.27,3849,1322,251,0.0
+Angle step 23-26 deg,LQI,17.49,4.87,3.18,3807,1280,245,0.0
+Angle step 23-26 deg,Stanford,17.15,3.30,2.95,2744,216,195,0.0
+Angle step 23-26 deg,PID,17.26,3.42,3.06,4757,2229,292,0.0
+Radius step 12-14 m,LQI,21.24,7.40,0.93,3261,733,152,0.0
+Radius step 12-14 m,Stanford,15.05,1.21,0.82,2921,394,102,0.0
+Radius step 12-14 m,PID,19.35,5.50,0.93,3160,632,163,0.0
+Repeated steps,LQI,23.00,16.43,4.23,3897,2325,369,0.1
+Repeated steps,Stanford,19.38,5.75,3.06,3130,841,272,0.0
+Repeated steps,PID,23.00,36.84,5.11,4757,2527,457,1.3
+Side force 800 N,LQI,14.77,1.30,0.31,2960,432,248,0.0
+Side force 800 N,Stanford,14.40,3.44,3.23,2609,82,68,0.0
+Side force 800 N,PID,14.36,0.66,0.20,3181,654,261,0.0
+Wind 800 N,LQI,14.92,1.32,0.61,3284,933,584,0.0
+Wind 800 N,Stanford,17.67,4.32,2.84,2825,330,212,0.0
+Wind 800 N,PID,14.64,0.80,0.51,3290,959,591,0.0
+Friction -20%,LQI,17.65,3.92,0.78,3138,1421,635,0.0
+Friction -20%,Stanford,23.00,9.16,9.09,3298,2527,813,97.2
+Friction -20%,PID,16.16,2.32,0.64,3397,2527,699,0.0
+Friction +20%,LQI,15.07,4.57,0.81,3811,1284,647,0.0
+Friction +20%,Stanford,14.58,9.65,9.50,2699,172,158,0.0
+Friction +20%,PID,14.55,2.31,0.56,4500,1973,671,0.0
+Mass -10%,LQI,14.59,0.75,0.20,2527,302,291,0.0
+Mass -10%,Stanford,15.69,1.85,1.70,2527,239,226,0.0
+Mass -10%,PID,14.29,0.45,0.17,2527,382,290,0.0
+Mass +10%,LQI,14.05,0.71,0.22,2842,315,299,0.0
+Mass +10%,Stanford,13.84,1.93,1.87,2761,233,218,0.0
+Mass +10%,PID,14.05,0.41,0.19,2909,381,298,0.0
+Exact kinematics,LQI,13.88,0.26,0.02,2586,59,8,0.0
+Exact kinematics,Stanford,13.84,0.30,0.05,2532,4,4,0.0
+Exact kinematics,PID,13.88,0.14,0.01,2629,102,14,0.0
+Sensor noise + angle step,LQI,17.70,5.09,2.89,3837,1310,211,0.0
+Sensor noise + angle step,Stanford,17.28,3.43,2.76,2753,225,182,0.0
+Sensor noise + angle step,PID,17.40,3.55,2.82,4804,2277,240,0.0
